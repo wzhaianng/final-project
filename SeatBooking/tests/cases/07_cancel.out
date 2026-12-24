@@ -1,0 +1,83 @@
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Number of rows and columns: Created a 2 x 3 seating chart.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: Booked seat (1, 3) for Alice.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: Booked seat (2, 1) for Bob.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: 
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: Cancelled the booking of seat (1, 3) for Alice.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: 
+Seat chart (2 x 3)   [ . = available, X = booked ]
+      1  2  3
+  1   .  .  .
+  2   X  .  .
+
+Total seats    : 6
+Booked seats   : 1
+Available seats: 5
+Occupancy      : 16.67%
+Available seats:
+  row  1: 1 2 3
+  row  2: 2 3
+Current bookings:
+  seat (2, 1): booked by Bob
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Goodbye.

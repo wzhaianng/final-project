@@ -1,0 +1,50 @@
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Number of rows and columns: Created a 2 x 3 seating chart.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: Booked seat (1, 2) for Alice.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: Booked seat (2, 2) for Bob Bob.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: File name: Saved the seating chart to 'saved_test.txt'.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Goodbye.

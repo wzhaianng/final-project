@@ -1,0 +1,72 @@
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Number of rows and columns: Created a 1 x 2 seating chart.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: Booked seat (1, 1) for Alice.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: Booked seat (1, 2) for Bob.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Row and column: Guest name: 
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: 
+Seat chart (1 x 2)   [ . = available, X = booked ]
+      1  2
+  1   X  X
+
+Total seats    : 2
+Booked seats   : 2
+Available seats: 0
+Occupancy      : 100.00%
+Available seats:
+  row  1: (none)
+Current bookings:
+  seat (1, 1): booked by Alice
+  seat (1, 2): booked by Bob
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Goodbye.

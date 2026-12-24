@@ -1,0 +1,4 @@
+Error: please enter a number.
+Error: rows and columns must be between 1 and 50.
+Error: unknown choice.
+Error: invalid seat input.

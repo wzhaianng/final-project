@@ -1,0 +1,46 @@
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Number of rows and columns: Created a 3 x 4 seating chart.
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: 
+Seat chart (3 x 4)   [ . = available, X = booked ]
+      1  2  3  4
+  1   .  .  .  .
+  2   .  .  .  .
+  3   .  .  .  .
+
+Total seats    : 12
+Booked seats   : 0
+Available seats: 12
+Occupancy      : 0.00%
+Available seats:
+  row  1: 1 2 3 4
+  row  2: 1 2 3 4
+  row  3: 1 2 3 4
+Current bookings:
+  (none)
+
+===== Seat Booking System =====
+1. Create a new seating chart
+2. Load a seating chart from file
+3. Show chart, statistics and available seats
+4. Book a seat
+5. Cancel a booking
+6. Save the seating chart to file
+0. Exit
+Choice: Goodbye.
